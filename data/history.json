@@ -56,5 +56,23 @@
       "category": "With tolls"
     },
     "createdAt": "2026-12-13T10:33:46.803Z"
+  },
+  {
+    "id": "59a6265a-1fc7-40ef-a37d-8b50d67d62d2",
+    "input": {
+      "distance": 100000,
+      "consumption": 200,
+      "fuelPrice": 200,
+      "passengers": 4,
+      "tolls": 10020
+    },
+    "result": {
+      "fuelLitres": 200000,
+      "totalCost": 40010020,
+      "costPerPassenger": 10002505,
+      "roundTripCost": 80020040,
+      "category": "With tolls"
+    },
+    "createdAt": "2026-12-18T13:11:07.393Z"
   }
 ]
